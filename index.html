@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RefLens AI | AI Officiating Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <nav class="nav">
+    <a class="brand" href="#top"><span></span>RefLens AI</a>
+    <div class="nav-links">
+      <a href="#demo">Live Demo</a>
+      <a href="#sports">Sports</a>
+      <a href="#system">How It Works</a>
+      <a href="#financials">Affordability</a>
+    </div>
+    <a class="nav-cta" href="#demo">Run Demo</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">AI referee assistance for youth sports</p>
+        <h1>VAR-level vision for games that never get VAR.</h1>
+        <p class="lede">
+          RefLens AI connects to full-field cameras like Veo, scans the pitch in real time, identifies missed calls, and sends a simple signal back to the center referee.
+        </p>
+        <div class="hero-actions">
+          <a href="#demo" class="button primary">Watch the AI call it</a>
+          <a href="#sports" class="button ghost">See other sports</a>
+          <a href="#financials" class="button ghost">Why it matters</a>
+        </div>
+      </div>
+
+      <div class="hero-product">
+        <div class="floating-chip chip-a">Full-field scan</div>
+        <div class="floating-chip chip-b">Ref signal ready</div>
+        <div class="hero-screen">
+          <div class="screen-bar">
+            <span><i></i> Camera online</span>
+            <strong>94% confidence</strong>
+          </div>
+          <div class="hero-field">
+            <div class="camera-tower mini">
+              <div class="camera-body"><b></b></div>
+              <div class="camera-pole"></div>
+            </div>
+            <div class="yellow-scan"></div>
+            <div class="hero-line offside"></div>
+            <div class="hero-player blue hp1"></div>
+            <div class="hero-player red hp2"></div>
+            <div class="hero-player blue hp3"></div>
+            <div class="hero-player red hp4"></div>
+            <div class="hero-ball"></div>
+            <div class="call-badge">OFFSIDE RECOMMENDED</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="demo-zone reveal">
+      <div class="section-head">
+        <p class="eyebrow">Soccer is the main use case</p>
+        <h2>Click a call. The field shows exactly what the AI sees.</h2>
+        <p>Designed around the game you play: one center ref, no assistant refs, and a camera already recording the match.</p>
+      </div>
+
+      <div class="wide-demo">
+        <div class="demo-controls">
+          <button class="pill active" data-call="out" type="button">Ball Out</button>
+          <button class="pill" data-call="offside" type="button">Offside</button>
+          <button class="pill" data-call="foul" type="button">Foul</button>
+          <button class="pill" data-call="handball" type="button">Handball</button>
+        </div>
+
+        <div class="demo-grid">
+          <div class="simulation-stage soccer call-out" aria-label="Soccer AI referee simulation">
+            <div class="camera-tower">
+              <div class="camera-body"><b></b></div>
+              <div class="camera-pole"></div>
+              <span>Veo-style camera</span>
+            </div>
+
+            <div class="pitch">
+              <div class="pitch-lines"></div>
+              <div class="scanner-cone"></div>
+              <div class="touch-alert"></div>
+              <div class="offside-rule-line"></div>
+              <div class="foul-ring"></div>
+              <div class="hand-ring"></div>
+              <div class="pass-trail"></div>
+
+              <div class="person ref"><span></span><i></i><b></b></div>
+              <div class="person blue p1"><span></span><i></i><b></b></div>
+              <div class="person blue p2"><span></span><i></i><b></b></div>
+              <div class="person blue p3"><span></span><i></i><b></b></div>
+              <div class="person blue p4"><span></span><i></i><b></b></div>
+              <div class="person red r1"><span></span><i></i><b></b></div>
+              <div class="person red r2"><span></span><i></i><b></b></div>
+              <div class="person red r3"><span></span><i></i><b></b></div>
+              <div class="person red r4"><span></span><i></i><b></b></div>
+              <div class="sim-ball"></div>
+
+              <div class="call-label label-scan">Yellow scan maps the pitch</div>
+              <div class="call-label label-out">Ball fully crosses the touchline</div>
+              <div class="call-label label-offside">Attacker is past the defender when the pass starts</div>
+              <div class="call-label label-foul">Late contact: player goes down</div>
+              <div class="call-label label-handball">Ball hits extended arm</div>
+              <div class="ref-signal">OUT</div>
+              <div class="signal-line"></div>
+            </div>
+          </div>
+
+          <aside class="decision-panel">
+            <div class="panel-top">
+              <span>Decision Engine</span>
+              <strong id="callConfidence">94%</strong>
+            </div>
+            <h3 id="callTitle">Ball out of play</h3>
+            <p id="callText">The ball fully crosses the sideline before the next touch. RefLens AI sends the center referee an OUT signal.</p>
+            <div class="timeline">
+              <div class="timeline-item active"><span>01</span><p id="stepOne">Camera sees the full field.</p></div>
+              <div class="timeline-item"><span>02</span><p id="stepTwo">AI tracks the ball against the line.</p></div>
+              <div class="timeline-item"><span>03</span><p id="stepThree">Rule engine confirms the call.</p></div>
+              <div class="timeline-item"><span>04</span><p id="stepFour">Signal reaches the center referee.</p></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="sports" class="sports-section reveal">
+      <div class="section-head">
+        <p class="eyebrow">Expands beyond soccer</p>
+        <h2>Same AI layer. Different sports. Different calls.</h2>
+        <p>Soccer is the beachhead, but the product becomes more valuable when it can support any team with a camera feed.</p>
+      </div>
+
+      <div class="sport-tabs">
+        <button class="sport-tab active" data-sport="soccer" type="button">Soccer</button>
+        <button class="sport-tab" data-sport="basketball" type="button">Basketball</button>
+        <button class="sport-tab" data-sport="tennis" type="button">Tennis</button>
+      </div>
+
+      <div class="sport-showcase cinematic">
+        <div class="sport-visual soccer-sport active">
+          <div class="sport-field soccer-field">
+            <div class="sport-camera"><div class="sport-cam-head"><b></b></div><span></span></div>
+            <div class="sport-scan"></div>
+            <div class="sport-grid-glow"></div>
+            <div class="sport-line-alert soccer-line-alert"></div>
+            <div class="sport-person blue one"></div>
+            <div class="sport-person red two"></div>
+            <div class="sport-person blue three"></div>
+            <div class="sport-person red four"></div>
+            <div class="sport-person blue five"></div>
+            <div class="sport-person red six"></div>
+            <div class="sport-ball soccer-ball"></div>
+            <div class="sport-alert">Offside line check</div>
+          </div>
+        </div>
+        <div class="sport-visual basketball-sport">
+          <div class="sport-field court-field">
+            <div class="sport-camera"><div class="sport-cam-head"><b></b></div><span></span></div>
+            <div class="sport-scan"></div>
+            <div class="sport-grid-glow"></div>
+            <div class="sport-line-alert court-line-alert"></div>
+            <div class="hoop"></div>
+            <div class="three-line"></div>
+            <div class="sport-person blue b-one"></div>
+            <div class="sport-person red b-two"></div>
+            <div class="sport-person blue b-three"></div>
+            <div class="sport-person red b-four"></div>
+            <div class="sport-person blue b-five"></div>
+            <div class="sport-ball basket-ball"></div>
+            <div class="sport-alert">Foot on 3-point line</div>
+          </div>
+        </div>
+        <div class="sport-visual tennis-sport">
+          <div class="sport-field tennis-field">
+            <div class="sport-camera"><div class="sport-cam-head"><b></b></div><span></span></div>
+            <div class="sport-scan"></div>
+            <div class="sport-grid-glow"></div>
+            <div class="sport-line-alert tennis-line-alert"></div>
+            <div class="net"></div>
+            <div class="sport-person blue t-one"></div>
+            <div class="sport-person red t-two"></div>
+            <div class="sport-person blue t-three"></div>
+            <div class="sport-person red t-four"></div>
+            <div class="sport-ball tennis-ball"></div>
+            <div class="sport-alert">Ball lands out</div>
+          </div>
+        </div>
+        <div class="sport-copy">
+          <span id="sportKicker">Main sport</span>
+          <h3 id="sportTitle">Soccer assistant referee</h3>
+          <p id="sportText">Track offsides, balls out of play, fouls, and handballs for games that cannot afford a full referee crew.</p>
+          <div class="sport-steps">
+            <div class="sport-step active"><b>01</b><p id="sportStepOne">Camera scans the entire field.</p></div>
+            <div class="sport-step"><b>02</b><p id="sportStepTwo">AI tracks ball, players, and boundary lines.</p></div>
+            <div class="sport-step"><b>03</b><p id="sportStepThree">Rules engine flags the likely call.</p></div>
+            <div class="sport-step"><b>04</b><p id="sportStepFour">Ref receives a fast decision signal.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="system" class="system-section reveal">
+      <div class="system-card">
+        <div class="system-map">
+          <div class="node camera">Camera Feed</div>
+          <div class="node vision">Vision Model</div>
+          <div class="node rules">Rules Engine</div>
+          <div class="node refnode">Ref Alert</div>
+          <div class="route route-a"></div>
+          <div class="route route-b"></div>
+          <div class="route route-c"></div>
+          <div class="pulse pulse-a"></div>
+          <div class="pulse pulse-b"></div>
+          <div class="pulse pulse-c"></div>
+        </div>
+        <div class="system-copy">
+          <p class="eyebrow">How it can work</p>
+          <h2>Not magic. A realistic software layer on cameras teams already use.</h2>
+          <p>RefLens AI would combine computer vision, field calibration, pose detection, ball tracking, and sport-specific rules. The referee still makes the final call, but the AI gives them the view they are missing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="financials" class="finance-section reveal">
+      <div class="section-head">
+        <p class="eyebrow">Financial impact</p>
+        <h2>Fairer calls can make competitive sports more accessible.</h2>
+        <p>If leagues can support lower-level games with one center ref plus AI assistance, they can reduce staffing pressure and lower costs for clubs and families.</p>
+      </div>
+      <div class="finance-row">
+        <article>
+          <span>01</span>
+          <strong>Reduce assistant ref costs</strong>
+          <p>Keep the center referee while using AI for line calls and missed moments.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <strong>Lower club fees</strong>
+          <p>Less operating cost means tournaments and seasons can become more affordable.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <strong>More kids can play</strong>
+          <p>Cheaper access means more students can join club sports and stay active.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
